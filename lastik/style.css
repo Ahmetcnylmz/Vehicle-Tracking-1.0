@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background: linear-gradient(45deg, white, black);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    background: #ddd;
+    width: 550px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+}
+.arrow{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+.arrow:hover{
+    color: white;
+}
+.add{
+    background: #c5c5c5;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 15px;
+}
+input, select, button{
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+button{
+    background: #939393;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+button:hover{
+    background: #555;
+}
+.tire-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.tire-card{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.location{
+    color: #aaa;
+    font-size: 15px;
+    font-weight: bold;
+}
+.value{
+    font-size: 25px;
+    font-weight: bold;
+    margin: 5px;
+}
+.value span{
+    font-size: 15px;
+    color: #888;
+}
+.teet{
+    font-size: 15px;
+    color: #666;
+}
+.indicator{
+    height: 6px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.good .indicator{
+    background: #2ecc71;
+}
+.warning .indicator{
+    background: #f1c40f;
+}
+.critical .indicator{
+    background: #e74c3c;
+}
+.critical .value{
+    color: #e74c3c;
+}

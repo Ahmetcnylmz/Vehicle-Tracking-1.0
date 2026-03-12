@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lastik Takibi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="../araç takip.html" class="arrow"><</a>
+            <h1>Lastik Takibi</h1>
+        </div>
+        <div class="add">
+            <h3>Durum Güncelle</h3>
+            <select class="text" id="lastikSec">
+                <option value="0">Ön Sol Lastik</option>
+                <option value="1">Ön Sağ Lastik</option>
+                <option value="2">Arka Sol Lastik</option>
+                <option value="3">Arka Sağ Lastik</option>
+            </select>
+            <input type="number" id="psiInput" placeholder="Basınç (PSI)">
+            <input type="number" id="disInput" placeholder="Diş Derinliği (mm)">
+            <button onclick="kaydetBtn()">Verileri Kaydet</button>
+        </div>
+        <div class="tire-grid">
+            <div class="tire-card">
+                <span class="location">Ön Sol</span>
+                <div class="value">-- <span>PSI</span></div>
+                <div class="teet">Diş: -- mm</div>
+                <div class="indicator"></div>
+            </div>
+            <div class="tire-card">
+                <span class="location">Ön Sağ</span>
+                <div class="value">-- <span>PSI</span></div>
+                <div class="teet">Diş: -- mm</div>
+                <div class="indicator"></div>
+            </div>
+            <div class="tire-card">
+                <span class="location">Arka Sol</span>
+                <div class="value">-- <span>PSI</span></div>
+                <div class="teet">Diş: -- mm</div>
+                <div class="indicator"></div>
+            </div>
+            <div class="tire-card">
+                <span class="location">Arka Sağ</span>
+                <div class="value">-- <span>PSI</span></div>
+                <div class="teet">Diş: -- mm</div>
+                <div class="indicator"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
